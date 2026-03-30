@@ -1,0 +1,37 @@
+Q1: What are components in React? Difference between functional and class components
+Components are the building blocks of a React application. They are reusable, independent pieces of UI.
+
+Types of components:
+1. Functional Components
+Simple JavaScript functions
+Return JSX
+Use Hooks (like useState, useEffect)
+2. Class Components
+ES6 classes
+Extend React.Component
+Use lifecycle methods
+
+Q2: How do you pass data using props?
+Props (short for properties) are used to pass data from parent component to child component.
+Props are read-only and cannot be modified by the child.
+
+Example:
+
+function Greeting(props) {
+  return <h1>Hello {props.name}</h1>;
+}
+<Greeting name="Manthan" />
+
+Q3: Role of render() in class components
+The render() method is mandatory in class components. It returns JSX that describes what should be displayed on the screen.
+
+It is called whenever state or props change
+It must return a single parent element
+
+Example:
+
+class App extends React.Component {
+  render() {
+    return <h1>Hello World</h1>;
+  }
+}

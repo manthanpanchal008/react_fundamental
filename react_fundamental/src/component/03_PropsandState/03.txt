@@ -1,0 +1,31 @@
+
+Q1: What are props? Difference between props and state
+
+Props are inputs passed from parent to child components.
+
+Difference:
+
+Props	            State
+Read-only	        Mutable
+Passed from parent	Managed inside component
+
+Q2: Concept of state
+State is an object that stores data that can change over time in a component.
+It allows React components to be dynamic and interactive.
+When state changes, React re-renders the component.
+
+Example:
+
+const [count, setCount] = useState(0);
+
+Q3: Why this.setState() is used in class components?
+this.setState() is used to update the state in class components.
+
+How it works:
+
+Updates the state object
+Triggers re-render
+Works asynchronously
+
+Example:
+this.setState({ count: this.state.count + 1 });

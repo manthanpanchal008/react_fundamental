@@ -1,0 +1,16 @@
+Q1: What is JSX in React.js? Why is it used?
+
+JSX (JavaScript XML) is a syntax extension for JavaScript that allows developers to write HTML-like code inside JavaScript. It is mainly used in React to describe how the UI should look.
+
+Although JSX looks like HTML, it is not directly understood by browsers. It is transpiled (converted) into JavaScript using tools like Babel, which converts JSX into React.createElement() calls.
+
+Why JSX is used:
+
+Improves readability – Code looks similar to HTML, so it is easier to understand.
+Declarative UI – You describe what the UI should look like instead of how to create it step-by-step.
+Combines logic and UI – JavaScript logic and UI structure are written together.
+Better developer experience – Easier debugging and faster development.
+
+Example:
+
+const element = <h1>Hello World</h1>;

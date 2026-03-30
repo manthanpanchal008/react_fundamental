@@ -1,0 +1,12 @@
+Q1: Rendering lists & importance of keys
+Lists are rendered using .map().
+Keys are important because:
+    Help React identify elements
+    Improve performance
+    Avoid UI bugs
+
+
+Q2: What happens without keys?
+React shows warning
+Inefficient updates
+Wrong UI rendering

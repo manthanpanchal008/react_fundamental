@@ -1,0 +1,33 @@
+Q2: How is JSX different from regular JavaScript? Can you write JavaScript inside JSX?
+Difference between JSX and JavaScript:
+
+JSX	                JavaScript
+
+Looks like HTML	    Pure programming language
+Used for UI	Used    for logic
+Needs transpilation	Runs directly in browser
+Uses components	    Uses functions/objects
+
+JSX is syntactic sugar over JavaScript. Under the hood, JSX is converted into JavaScript function calls.
+
+Can we write JavaScript inside JSX?
+Yes, we can write JavaScript inside JSX using curly braces {}.
+
+Inside {}, you can:
+
+Use variables
+Call functions
+Perform calculations
+Use expressions (not statements like if directly)
+
+Example:
+
+const name = "Manthan";
+const age = 22;
+
+return (
+  <div>
+    <h1>Hello {name}</h1>
+    <p>Next year age: {age + 1}</p>
+  </div>
+);

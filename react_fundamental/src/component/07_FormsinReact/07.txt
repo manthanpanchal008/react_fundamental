@@ -1,0 +1,8 @@
+Q1: Handling forms & controlled components
+Controlled components are forms where input values are controlled by React state.
+
+Q2: Controlled vs Uncontrolled
+Controlled	    Uncontrolled
+Uses state	    Uses DOM
+More control	Less control
+Recommended	    Less used

@@ -1,0 +1,25 @@
+Q1: Events in React vs JavaScript (Synthetic Events)
+
+React uses Synthetic Events, which are wrappers around native browser events.
+
+Advantages:
+Cross-browser compatibility
+Same behavior in all browsers
+Better performance
+
+Q2: Common event handlers
+onClick
+<button onClick={handleClick}>Click</button>
+onChange
+<input onChange={(e) => setValue(e.target.value)} />
+onSubmit
+<form onSubmit={handleSubmit}></form>
+
+
+Q3: Why bind event handlers in class components?
+In class components, this is not automatically bound.
+
+So we use:
+this.handleClick = this.handleClick.bind(this);
+
+Otherwise, this will be undefined.

@@ -1,0 +1,19 @@
+
+Q1: What is conditional rendering?
+Conditional rendering means displaying different UI elements based on conditions.
+
+
+Q2: Methods
+
+1. If-else
+if (isLoggedIn) {
+  return <Dashboard />;
+} else {
+  return <Login />;
+}
+
+2. Ternary Operator
+{isLoggedIn ? <Dashboard /> : <Login />}
+
+3. Logical AND (&&)
+{isLoggedIn && <Dashboard />}

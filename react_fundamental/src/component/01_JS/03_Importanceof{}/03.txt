@@ -1,0 +1,10 @@
+Q3: Importance of using curly braces {} in JSX expressions
+
+Curly braces {} in JSX are used to embed JavaScript expressions inside HTML-like code.
+
+Why important:
+
+Dynamic content rendering – Display changing data
+Execute JavaScript expressions – Like calculations or conditions
+Call functions inside JSX
+Bind variables to UI

@@ -1,0 +1,20 @@
+9. Lifecycle Methods
+
+Q1: Lifecycle phases
+Mounting – Component created
+Updating – State/props change
+Unmounting – Component removed
+
+Q2: Important lifecycle methods
+
+componentDidMount()
+Runs after component is added
+Used for API calls
+
+componentDidUpdate()
+Runs after updates
+Used for reacting to changes
+
+componentWillUnmount()
+Runs before removal
+Used for cleanup (timers, subscriptions)
